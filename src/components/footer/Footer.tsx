@@ -16,10 +16,10 @@ const Footer = () => {
             className="flex flex-col gap-y-2 w-full max-w-5xl text-pretty text-center text-small text-zinc-100 pb-2 pt-6 px-4 mb-1 mt-auto"
             data-testid="footer"
         >
-            <span>
-                Copyright &#169; {year} Michael Münzenhofer. All Rights
-                Reserved.
+            <span aria-hidden="true">
+                Copyright &#169; {year} Michael Münzenhofer. MIT License.
             </span>
+            <span className="sr-only">{`Copyright ${year} Michael Münzenhofer. MIT License.`}</span>
             <a
                 href="https://github.com/StackOverflowIsBetterThanAnyAI/infinite-scroll-feed-inaccessible"
                 onKeyDown={(e) => handleKeyDown(e)}
